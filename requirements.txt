@@ -1,0 +1,5 @@
+# Core dependencies for the in-context learning ridge regression project
+torch
+numpy
+matplotlib
+transformer-lens  # Optional: hook utilities for attention probing
